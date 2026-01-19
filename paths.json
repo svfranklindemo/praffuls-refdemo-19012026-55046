@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/69313f3e6925e4f84056bf87/language-masters/en:/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/en/:/en/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/fr/:/fr/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/fr:/fr",
-    "/content/69313f3e6925e4f84056bf87/language-masters/es/:/es/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/es:/es",
-    "/content/69313f3e6925e4f84056bf87/language-masters/ja/:/ja/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/ja:/ja",
-    "/content/69313f3e6925e4f84056bf87/language-masters/de/:/de/",
-    "/content/69313f3e6925e4f84056bf87/language-masters/de:/de",
-    "/content/69313f3e6925e4f84056bf87/configuration:/.helix/config.json",
-    "/content/69313f3e6925e4f84056bf87/metadata:/metadata.json",
-    "/content/69313f3e6925e4f84056bf87/redirects:/redirects.json",
-    "/content/69313f3e6925e4f84056bf87/placeholders:/placeholders.json"
+    "/content/696dc6359dc9d74ce62b2823/language-masters/en:/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/en/:/en/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/fr/:/fr/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/fr:/fr",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/es/:/es/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/es:/es",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/ja/:/ja/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/ja:/ja",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/de/:/de/",
+    "/content/696dc6359dc9d74ce62b2823/language-masters/de:/de",
+    "/content/696dc6359dc9d74ce62b2823/configuration:/.helix/config.json",
+    "/content/696dc6359dc9d74ce62b2823/metadata:/metadata.json",
+    "/content/696dc6359dc9d74ce62b2823/redirects:/redirects.json",
+    "/content/696dc6359dc9d74ce62b2823/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/69313f3e6925e4f84056bf87/",
-    "/content/dam/69313f3e6925e4f84056bf87/"
+    "/content/696dc6359dc9d74ce62b2823/",
+    "/content/dam/696dc6359dc9d74ce62b2823/"
   ]
 }
